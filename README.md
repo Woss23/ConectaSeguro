@@ -6,10 +6,6 @@ Este projeto é a continuação do Projeto 1 (feito em HTML, CSS e JS puro). Ago
 
 **Repositório:** https://github.com/Woss23/ConectaSeguro
 
-> **Status:** Check-in 2 (migração do HTML e CSS para Next.js). Os próximos passos estão na seção [Roadmap](#roadmap).
-
----
-
 ## Integrantes
 
 | Nome completo | RA |
@@ -119,12 +115,6 @@ Com React isso muda:
 - **Rota dinâmica:** uma única página `/golpes/[id]` serve para todos os golpes. Antes teríamos que criar um HTML para cada um.
 - **API dentro do próprio projeto:** os dados dos golpes ficam num JSON e são entregues por uma rota de API, em vez de estarem escritos direto no HTML.
 
----
-
-## Check-in 2: migração para Next.js
-
-Neste check-in pegamos o HTML e o CSS do Projeto 1 e passamos para um projeto Next.js (usando o **Pages Router**). O JavaScript do Projeto 1 (quiz, teste de senha e abas de "O que fazer") **ainda não foi migrado**: ele vira `useState`/`useEffect` no Check-in 3. Por isso, por enquanto, o quiz mostra as 4 perguntas ao mesmo tempo e o campo de senha ainda não avalia nada.
-
 ### Estrutura do projeto
 
 ```
@@ -203,28 +193,6 @@ npm run dev
 ```
 
 Depois é só abrir `http://localhost:3000` no navegador.
-
----
-
-## Uso de Inteligência Artificial
-
-
-
-| Ferramenta | Para que usamos |
-|---|---|
-| Claude (Anthropic) | Ideação, sugestão de como dividir o site em rotas e componentes, geração das imagens dos wireframes a partir dos prints do site do Projeto 1 e, no Check-in 2, apoio na conversão do HTML e CSS do Projeto 1 para JSX e CSS Modules |
-
----
-
-## Roadmap
-
-- [x] **Check-in 1:** ideação e protótipo (wireframes)
-- [x] **Check-in 2:** estrutura inicial em Next.js e migração do HTML/CSS
-- [ ] **Check-in 3:** conversão para componentes React e interatividade básica
-- [ ] **Check-in 4:** rotas simples e dinâmica
-- [ ] **Check-in 5:** rota de API pronta e consumo via `fetch`
-- [ ] **Entrega final:** README completo, projeto funcionando e apresentação
-- [ ] _(opcional)_ Deploy na Vercel
 
 
 

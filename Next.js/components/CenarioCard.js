@@ -1,3 +1,4 @@
+"use client"
 import { useState } from "react";
 import PassoItem from "./PassoItem";
 import styles from "../styles/OQueFazer.module.css";

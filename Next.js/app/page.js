@@ -1,5 +1,9 @@
+// Andre Elias Lemos Caputo - RA 10414551
+// Paulo Cezar - RA 10780379
+// Pedro Morais da Silva - RA 10771425
+// Rafael Henrique Woss - RA 10771377
+
 import Link from "next/link";
-import Layout from "../components/Layout";
 import EstatisticaCard from "../components/EstatisticaCard";
 import CardTema from "../components/CardTema";
 import styles from "../styles/Home.module.css";
@@ -35,7 +39,7 @@ const temas = [
 
 export default function Home() {
   return (
-    <Layout titulo="ConectaSeguro">
+    <>
       <section className={styles.educacao}>
         <h4>Educação digital gratuita para todos</h4>
       </section>
@@ -104,6 +108,6 @@ export default function Home() {
 
         <Link href="/quiz">Comece o quiz →</Link>
       </section>
-    </Layout>
+    </>
   );
 }

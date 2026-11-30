@@ -3,6 +3,7 @@
 // Pedro Morais da Silva - RA 10771425
 // Rafael Henrique Woss - RA 10771377
 
+"use client"
 import { useState } from "react";
 import styles from "../styles/Senha.module.css";
 
